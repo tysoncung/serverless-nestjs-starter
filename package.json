@@ -1,0 +1,51 @@
+{
+  "name": "serverless-nestjs-starter",
+  "version": "1.0.0",
+  "description": "AWS Serverless NestJS Starter Kit — API Gateway + Lambda + NestJS + CDK with Fastify",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint 'src/**/*.ts' 'infra/**/*.ts'",
+    "cdk": "cdk",
+    "deploy:dev": "cdk deploy -c deployment=dev --require-approval never",
+    "deploy:staging": "cdk deploy -c deployment=staging --require-approval broadening",
+    "deploy:prod": "cdk deploy -c deployment=prod --require-approval broadening",
+    "synth": "cdk synth -c deployment=dev",
+    "diff": "cdk diff -c deployment=dev"
+  },
+  "dependencies": {
+    "@aws-lambda-powertools/logger": "^2.12.0",
+    "@aws-lambda-powertools/tracer": "^2.12.0",
+    "@middy/core": "^5.5.0",
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/platform-fastify": "^11.0.0",
+    "@nestjs/swagger": "^11.0.0",
+    "aws-lambda-fastify": "^5.0.0",
+    "fastify": "^5.2.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "^11.0.0",
+    "@swc/core": "^1.10.0",
+    "@types/aws-lambda": "^8.10.147",
+    "@types/node": "^22.10.0",
+    "aws-cdk": "^2.177.0",
+    "aws-cdk-lib": "^2.177.0",
+    "constructs": "^10.4.2",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "unplugin-swc": "^1.5.0",
+    "vitest": "^3.0.0"
+  }
+}

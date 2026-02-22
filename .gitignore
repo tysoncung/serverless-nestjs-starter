@@ -1,0 +1,12 @@
+node_modules/
+dist/
+cdk.out/
+coverage/
+*.js
+*.d.ts
+*.js.map
+!vitest.config.ts
+!cdk.json
+.env
+.env.*
+!.env.example
